@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Helvetica,Arial,sans-serif">
+<rect width="760" height="320" fill="#ffffff"/>
+<text x="56" y="24" font-size="15" font-weight="bold" fill="#222">Put value vs strike: American (CRR) and European (Black–Scholes)</text>
+<text x="14" y="154.0" font-size="11" fill="#666" transform="rotate(-90 14 154.0)" text-anchor="middle">put value</text>
+<text x="740" y="298" font-size="11" fill="#666" text-anchor="end">strike</text>
+<line x1="56" x2="740" y1="268" y2="268" stroke="#eee"/>
+<text x="50" y="272" font-size="11" text-anchor="end" fill="#666">0</text>
+<line x1="56" x2="740" y1="211" y2="211" stroke="#eee"/>
+<text x="50" y="215" font-size="11" text-anchor="end" fill="#666">10</text>
+<line x1="56" x2="740" y1="154" y2="154" stroke="#eee"/>
+<text x="50" y="158" font-size="11" text-anchor="end" fill="#666">20</text>
+<line x1="56" x2="740" y1="97" y2="97" stroke="#eee"/>
+<text x="50" y="101" font-size="11" text-anchor="end" fill="#666">30</text>
+<line x1="56" x2="740" y1="40" y2="40" stroke="#eee"/>
+<text x="50" y="44" font-size="11" text-anchor="end" fill="#666">40</text>
+<text x="56" y="284" font-size="11" text-anchor="middle" fill="#666">70.0</text>
+<text x="193" y="284" font-size="11" text-anchor="middle" fill="#666">82.0</text>
+<text x="330" y="284" font-size="11" text-anchor="middle" fill="#666">94.0</text>
+<text x="466" y="284" font-size="11" text-anchor="middle" fill="#666">106.0</text>
+<text x="603" y="284" font-size="11" text-anchor="middle" fill="#666">118.0</text>
+<text x="740" y="284" font-size="11" text-anchor="middle" fill="#666">130.0</text>
+<polyline points="56,267 79,267 102,266 124,266 147,265 170,264 193,263 216,261 238,259 261,257 284,254 307,251 330,247 352,243 375,238 398,233 421,228 444,221 466,215 489,208 512,200 535,191 558,183 580,173 603,164 626,153 649,142 672,131 694,120 717,108 740,97" fill="none" stroke="#e4572e" stroke-width="1.6"/>
+<rect x="56" y="298" width="12" height="3" fill="#e4572e"/><text x="72" y="303" font-size="11" fill="#333">American put</text>
+<polyline points="56,267 79,267 102,266 124,266 147,265 170,264 193,263 216,261 238,260 261,257 284,255 307,252 330,249 352,245 375,241 398,236 421,231 444,226 466,220 489,214 512,207 535,200 558,193 580,185 603,177 626,169 649,160 672,151 694,142 717,133 740,124" fill="none" stroke="#2a6fdb" stroke-width="1.6"/>
+<rect x="164.0" y="298" width="12" height="3" fill="#2a6fdb"/><text x="180.0" y="303" font-size="11" fill="#333">European put</text>
+</svg>

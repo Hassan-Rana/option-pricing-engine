@@ -1,0 +1,179 @@
+{
+  "european_call": [
+    {
+      "method": "Black\u2013Scholes closed form",
+      "price": 10.450583572185565,
+      "abs_error": 0.0,
+      "std_error": 0.0,
+      "ms": 0.06597800000207599
+    },
+    {
+      "method": "CRR binomial, 100 steps",
+      "price": 10.430611662249024,
+      "abs_error": 0.0199719099365403,
+      "std_error": 0.0,
+      "ms": 0.3948500000028332
+    },
+    {
+      "method": "CRR binomial, 1000 steps",
+      "price": 10.448584103765096,
+      "abs_error": 0.0019994684204682756,
+      "std_error": 0.0,
+      "ms": 2.7244089999989285
+    },
+    {
+      "method": "CRR, average of 1000/1001 steps",
+      "price": 10.45045939702851,
+      "abs_error": 0.0001241751570546512,
+      "std_error": 0.0,
+      "ms": 5.281317999997981
+    },
+    {
+      "method": "Monte Carlo 200k paths, plain",
+      "price": 10.399277744592206,
+      "abs_error": 0.051305827593358444,
+      "std_error": 0.03283652867682621,
+      "ms": 5.261208000000295
+    },
+    {
+      "method": "Monte Carlo 200k paths, antithetic",
+      "price": 10.41219994801656,
+      "abs_error": 0.038383624169004094,
+      "std_error": 0.023190112047594878,
+      "ms": 2.6963369999997155
+    },
+    {
+      "method": "Monte Carlo 200k paths, control",
+      "price": 10.436075127379748,
+      "abs_error": 0.014508444805816367,
+      "std_error": 0.012556334327027099,
+      "ms": 7.48046300000027
+    }
+  ],
+  "binomial_max_abs_error_n200_plus": {
+    "raw": 0.00999231232569997,
+    "smoothed": 0.0006339780010655716
+  },
+  "variance_reduction": {
+    "european_spread_of_estimates_50k_paths": {
+      "plain": 0.06933435884274229,
+      "antithetic": 0.040013694611641275,
+      "control": 0.019728569190306623
+    },
+    "european_variance_reduction_factor": {
+      "plain": 1.0,
+      "antithetic": 3.0024770827710023,
+      "control": 12.35110543574978
+    },
+    "asian_call_price": 6.155668287201869,
+    "asian_spread_plain": 0.03572311304042529,
+    "asian_spread_control": 0.0007676935795874663,
+    "asian_variance_reduction_factor": 2165.32344719807,
+    "geometric_asian_closed_form": 5.94020022163352
+  },
+  "american_put": [
+    {
+      "strike": 80,
+      "european": 0.6871894039848714,
+      "american_crr": 0.7235779955349078,
+      "american_lsm": 0.7347921880607875,
+      "lsm_se": 0.007725666349212939,
+      "early_exercise_premium": 0.036388591550036375
+    },
+    {
+      "strike": 90,
+      "european": 2.3100966134802654,
+      "american_crr": 2.4724156231003,
+      "american_lsm": 2.4884596565235317,
+      "lsm_se": 0.015081884737722305,
+      "early_exercise_premium": 0.16231900962003465
+    },
+    {
+      "strike": 100,
+      "european": 5.573526022256971,
+      "american_crr": 6.090460396112638,
+      "american_lsm": 6.07899271820178,
+      "lsm_se": 0.022739607726490235,
+      "early_exercise_premium": 0.5169343738556673
+    },
+    {
+      "strike": 110,
+      "european": 10.675324824802793,
+      "american_crr": 11.972908004193073,
+      "american_lsm": 11.92754232183725,
+      "lsm_se": 0.02778900933773096,
+      "early_exercise_premium": 1.29758317939028
+    },
+    {
+      "strike": 120,
+      "european": 17.3950083566465,
+      "american_crr": 20.136115690278608,
+      "american_lsm": 20.07009379067742,
+      "lsm_se": 0.021108814188309743,
+      "early_exercise_premium": 2.741107333632108
+    }
+  ],
+  "implied_vol": {
+    "cases": 1990,
+    "max_price_error": 5.795506297090469e-10,
+    "identifiable_cases": 1964,
+    "max_vol_error": 1.4102743972621568e-10,
+    "ms_per_solve": 0.8692007095477395
+  },
+  "hedging": {
+    "premium": 4.3576193334575635,
+    "rebalances": [
+      4,
+      8,
+      13,
+      26,
+      52,
+      104,
+      252,
+      504
+    ],
+    "pnl_std": [
+      1.6214528288095764,
+      1.1725013949655614,
+      0.9359802486064559,
+      0.6732634672981735,
+      0.4763816892810959,
+      0.3393283121015371,
+      0.21744779087049107,
+      0.15595759290520075
+    ],
+    "loglog_slope": -0.48633841696568925,
+    "mispriced_vol": [
+      {
+        "sold_at_vol": 0.15,
+        "mean_pnl": -0.9970415541765382,
+        "pnl_std": 0.4863614330780827,
+        "price_difference": -0.9889502688803447
+      },
+      {
+        "sold_at_vol": 0.18,
+        "mean_pnl": -0.39880739310322777,
+        "pnl_std": 0.2719428108110398,
+        "price_difference": -0.3957618282593529
+      },
+      {
+        "sold_at_vol": 0.2,
+        "mean_pnl": 0.00015200921533169875,
+        "pnl_std": 0.21884449764664246,
+        "price_difference": 0.0
+      },
+      {
+        "sold_at_vol": 0.22,
+        "mean_pnl": 0.3991029306106206,
+        "pnl_std": 0.2598162965242477,
+        "price_difference": 0.3958877704182484
+      },
+      {
+        "sold_at_vol": 0.25,
+        "mean_pnl": 0.9974101230375468,
+        "pnl_std": 0.39597777119694977,
+        "price_difference": 0.9898158742201133
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Helvetica,Arial,sans-serif">
+<rect width="760" height="320" fill="#ffffff"/>
+<text x="56" y="24" font-size="15" font-weight="bold" fill="#222">CRR binomial error vs Black–Scholes (ATM call)</text>
+<text x="14" y="154.0" font-size="11" fill="#666" transform="rotate(-90 14 154.0)" text-anchor="middle">price error</text>
+<text x="740" y="298" font-size="11" fill="#666" text-anchor="end">tree steps</text>
+<line x1="56" x2="740" y1="268" y2="268" stroke="#eee"/>
+<text x="50" y="272" font-size="11" text-anchor="end" fill="#666">-0.2</text>
+<line x1="56" x2="740" y1="211" y2="211" stroke="#eee"/>
+<text x="50" y="215" font-size="11" text-anchor="end" fill="#666">-0.1</text>
+<line x1="56" x2="740" y1="154" y2="154" stroke="#eee"/>
+<text x="50" y="158" font-size="11" text-anchor="end" fill="#666">0</text>
+<line x1="56" x2="740" y1="97" y2="97" stroke="#eee"/>
+<text x="50" y="101" font-size="11" text-anchor="end" fill="#666">0.1</text>
+<line x1="56" x2="740" y1="40" y2="40" stroke="#eee"/>
+<text x="50" y="44" font-size="11" text-anchor="end" fill="#666">0.2</text>
+<text x="56" y="284" font-size="11" text-anchor="middle" fill="#666">10.0</text>
+<text x="193" y="284" font-size="11" text-anchor="middle" fill="#666">88.0</text>
+<text x="330" y="284" font-size="11" text-anchor="middle" fill="#666">166.0</text>
+<text x="466" y="284" font-size="11" text-anchor="middle" fill="#666">244.0</text>
+<text x="603" y="284" font-size="11" text-anchor="middle" fill="#666">322.0</text>
+<text x="740" y="284" font-size="11" text-anchor="middle" fill="#666">400.0</text>
+<line x1="56" x2="740" y1="154" y2="154" stroke="#999" stroke-dasharray="4 3"/>
+<polyline points="56,266 65,87 74,211 82,114 91,192 100,125 109,182 117,132 126,177 135,136 144,173 152,139 161,170 170,141 179,168 188,142 196,167 205,143 214,165 223,144 231,164 240,145 249,163 258,146 266,163 275,147 284,162 293,147 302,162 310,148 319,161 328,148 337,161 345,148 354,160 363,149 372,160 380,149 389,160 398,149 407,159 416,149 424,159 433,150 442,159 451,150 459,159 468,150 477,159 486,150 494,158 503,150 512,158 521,150 530,158 538,150 547,158 556,151 565,158 573,151 582,158 591,151 600,158 608,151 617,157 626,151 635,157 644,151 652,157 661,151 670,157 679,151 687,157 696,151 705,157 714,151 722,157 731,151 740,157" fill="none" stroke="#e4572e" stroke-width="1.6"/>
+<rect x="56" y="298" width="12" height="3" fill="#e4572e"/><text x="72" y="303" font-size="11" fill="#333">CRR, N steps</text>
+<polyline points="56,164 65,156 74,158 82,156 91,157 100,155 109,156 117,155 126,156 135,155 144,155 152,155 161,155 170,155 179,155 188,155 196,155 205,155 214,155 223,155 231,155 240,155 249,155 258,155 266,155 275,154 284,155 293,154 302,154 310,154 319,154 328,154 337,154 345,154 354,154 363,154 372,154 380,154 389,154 398,154 407,154 416,154 424,154 433,154 442,154 451,154 459,154 468,154 477,154 486,154 494,154 503,154 512,154 521,154 530,154 538,154 547,154 556,154 565,154 573,154 582,154 591,154 600,154 608,154 617,154 626,154 635,154 644,154 652,154 661,154 670,154 679,154 687,154 696,154 705,154 714,154 722,154 731,154 740,154" fill="none" stroke="#2a6fdb" stroke-width="1.6"/>
+<rect x="164.0" y="298" width="12" height="3" fill="#2a6fdb"/><text x="180.0" y="303" font-size="11" fill="#333">average of N and N+1 steps</text>
+</svg>
